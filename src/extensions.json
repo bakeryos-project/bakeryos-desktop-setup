@@ -13,7 +13,7 @@
   },
   {
     "name": "gtk4-ding@smedius.gitlab.com",
-    "version": "149"
+    "version": "150"
   },
   {
     "name": "clipboard-history@alexsaveau.dev",
@@ -25,6 +25,6 @@
   },
   {
     "name": "just-perfection-desktop@just-perfection",
-    "version": "37"
+    "version": "38"
   }
 ]
