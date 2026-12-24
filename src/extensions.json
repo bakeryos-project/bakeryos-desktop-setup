@@ -13,11 +13,11 @@
   },
   {
     "name": "gtk4-ding@smedius.gitlab.com",
-    "version": "150"
+    "version": "152"
   },
   {
     "name": "clipboard-history@alexsaveau.dev",
-    "version": "55"
+    "version": "56"
   },
   {
     "name": "status-tray@keithvassallo.com",
