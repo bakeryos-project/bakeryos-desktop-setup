@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.13.0](https://github.com/bakeryos-project/bakeryos-desktop-setup/compare/v1.12.0...v1.13.0) (2026-12-31)
+
+
+### Features
+
+* update GNOME extension versions for shell 51 ([9ba411d](https://github.com/bakeryos-project/bakeryos-desktop-setup/commit/9ba411d167d5de713478c229d3b5f69a61e0b953))
+* update GNOME extension versions for shell 51 ([feee5a1](https://github.com/bakeryos-project/bakeryos-desktop-setup/commit/feee5a1d26a1267d114bd7668068439e9588969f))
+
 ## [1.12.0](https://github.com/bakeryos-project/bakeryos-desktop-setup/compare/v1.11.0...v1.12.0) (2026-12-25)
 
 
